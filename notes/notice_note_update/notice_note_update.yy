@@ -1,0 +1,11 @@
+{
+  "$GMNotes":"v1",
+  "%Name":"notice_note_update",
+  "name":"notice_note_update",
+  "parent":{
+    "name":"Notes",
+    "path":"folders/Notes.yy",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}
